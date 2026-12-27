@@ -1,0 +1,37 @@
+.ryuguIcon{display:inline-block;background-image:url('assets/ryugu-treasures.webp');background-repeat:no-repeat;background-size:200% 200%;width:70px;height:65px;flex-shrink:0}
+.treasure-box{background-size:190.5775% 197.4803%;background-position:0 0}
+.treasure-pearl{background-size:211.1111% 200.64%;background-position:100% 0}
+.treasure-silver{background-size:200.64% 232.2222%;background-position:0 93.5574%}
+.treasure-gold{background-size:203.2415% 233.0855%;background-position:100% 92.4581%}
+#ryuguRewardArt{display:block;width:190px;height:180px;margin:0 auto 4px;filter:drop-shadow(0 0 18px #ffefac88)}
+#ryuguRewardArt[hidden],#ryuguChoices[hidden]{display:none}
+#game[data-state="ryuguReward"] #reward .rewardArt{display:none}
+#game[data-state="ryuguReward"] #reward{background:radial-gradient(ellipse at 50% 30%,#487a88,#163b53 75%);border-color:#ffe7a0;color:#fff8d7;box-shadow:0 0 0 3px #ad9451,0 12px 35px #001f4a70}
+#game[data-state="ryuguReward"] #rewardTag{color:#fff1b0;letter-spacing:.12em}
+#game[data-state="ryuguReward"] #rewardValue{color:#ffe37c}
+#game[data-state="ryuguReward"] #rewardDetail:empty{display:none}
+#ryuguChoices{position:absolute;top:45%;left:18px;right:18px;z-index:5;text-align:center}
+#ryuguChoices>p{display:inline-block;margin:0 0 8px;padding:5px 16px;border:1px solid #f4e7b377;border-radius:22px;background:#073b58c9;color:#fff6d7;font-weight:800;font-size:16px;box-shadow:0 4px 18px #07536b33}
+.tamatebakoRow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.tamatebakoRow button{position:relative;display:flex;flex-direction:column;align-items:center;padding:0 0 6px;background:none;transition:transform .2s;filter:drop-shadow(0 7px 7px #092a4460)}
+.tamatebakoRow button:hover,.tamatebakoRow button:focus-visible{transform:translateY(-9px);filter:drop-shadow(0 0 12px #fff0b6)}
+.tamatebakoRow button .ryuguIcon{width:128px;max-width:100%;height:auto;aspect-ratio:1;animation:tamatebakoFloat 2.8s ease-in-out infinite}
+.tamatebakoRow button:nth-child(2) .ryuguIcon{animation-delay:-.9s}
+.tamatebakoRow button:nth-child(3) .ryuguIcon{animation-delay:-1.8s}
+.boxNumber{display:grid;place-items:center;width:32px;height:32px;border:1px solid #e7c57b;border-radius:50%;background:#16425dec;color:#ffe9ab;font-size:16px;font-weight:900;margin-top:2px}
+.ryuguScene #hint{top:21%;filter:drop-shadow(0 2px 7px #123e66)}
+.ryuguScene #hint strong{font-size:25px;color:#fff6cb;font-weight:900}
+.ryuguScene .catchstrip{background:#103c56df}
+.catchstrip .catchitem>.ryuguIcon{width:42px;height:40px;max-width:100%}
+.row>.ryuguIcon{width:58px;height:54px}
+@keyframes tamatebakoFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@media(prefers-reduced-motion:reduce){.tamatebakoRow button .ryuguIcon{animation:none}.tamatebakoRow button{transition:none}}
+#game[data-state="ryuguMovie"] header,#game[data-state="ryuguMovie"] .hud,#game[data-state="ryuguMovie"] .controls,#game[data-state="ryuguMovie"] #hint,#game[data-state="ryuguMovie"] #toast,
+#game[data-state="ryuguArrival"] header,#game[data-state="ryuguArrival"] .hud,#game[data-state="ryuguArrival"] .controls,#game[data-state="ryuguArrival"] #hint,#game[data-state="ryuguArrival"] #toast,
+#game[data-state="ryuguReturn"] header,#game[data-state="ryuguReturn"] .hud,#game[data-state="ryuguReturn"] .controls,#game[data-state="ryuguReturn"] #hint,#game[data-state="ryuguReturn"] #toast{visibility:hidden;pointer-events:none}
+#game[data-state="ryuguTravel"] #hint strong{font-size:22px}
+.ryuguScene #scene{cursor:default}
+
+#ryuguMovieVideo{position:absolute;width:1px;height:1px;opacity:0;pointer-events:none;inset:0}
+
+.ryuguIcon.treasure-coral{background-image:url('assets/ryugu-legendary-coral.webp');background-size:contain;background-position:center;background-repeat:no-repeat}

@@ -1,0 +1,116 @@
+/* Shared HighTore assets from the supplied Minedrop / Unity Baccarat games. */
+@font-face{font-family:TcInter;src:url('assets/toreca/inter-bold.woff2') format('woff2');font-weight:700;font-display:swap}
+@font-face{font-family:TcNotoJP;src:url('assets/toreca/NotoSansJP-Bold.ttf') format('truetype');font-weight:700;font-display:swap}
+:root{--tc-font:TcInter,TcNotoJP,'Yu Gothic',sans-serif;--tc-skin:url('assets/toreca/tc_tab_modal_white.webp');--tc-red:url('assets/toreca/tc_button_red.webp');--tc-white:url('assets/toreca/tc_button_white.webp')}
+header{align-items:center;gap:8px;top:12px;left:16px;right:16px;z-index:16}
+header .logo{flex:0 0 218px;padding:0;text-align:left}
+header .logo img{width:218px;height:71px;object-position:left center}
+.balanceBox{position:relative;flex:0 0 170px;min-width:0;height:38px;display:flex;align-items:center;justify-content:flex-end;gap:4px;padding:0 9px 2px 34px;color:#090909;font:700 18px TcNotoJP,sans-serif;border:7px solid transparent;border-image:var(--tc-skin) 12.381 11.749 12.381 12.367 fill stretch;pointer-events:auto}
+.balanceBox b{font-weight:700;line-height:1;white-space:nowrap}
+.balanceBox small{font-size:10px;align-self:center;margin-top:6px}
+#coinCharge{position:absolute;left:-5px;top:50%;transform:translateY(-50%);width:34px;height:34px;padding:0;background:none}
+#coinCharge img{width:100%;height:100%}
+#coinCharge:active{filter:brightness(.9)}
+.hud{top:93px;gap:6px;z-index:9}
+.hud .baitBox,.hud .rodBox,.hud .nav,.hud .sound{background:#063854df;border:1px solid #b0efff;border-radius:13px;box-shadow:0 0 0 2px #10bdd770,inset 0 1px 4px #64d4ef55;text-shadow:none}
+.hud .baitBox{padding:5px 8px;gap:4px}
+.baitBox>span{font-size:14px}
+.hud .rodBox{flex:0 0 auto;min-width:0;padding:2px 7px;font-size:14px;gap:4px;justify-content:center;white-space:nowrap}
+
+.hud .rodBox img{width:25px}
+.hud .nav,.hud .sound{flex:0 0 56px;width:56px;height:46px;min-height:46px;max-height:46px;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:2px 0;line-height:1.1}
+.hud .nav small,.hud .sound small{font-size:10px;margin-top:2px;white-space:nowrap}
+.hud .baitBox{min-width:0;padding:5px 6px;gap:3px}
+.hud #instantCatch{font-size:13px;font-weight:800;line-height:19.8px}
+.hud #instantCatch small{line-height:11px}
+.hud #instantCatch:disabled{opacity:.55;cursor:default}
+.hud #instantCatch[aria-pressed="true"]{background:#ffe080;color:#49320a;border-color:#fff1b0}
+dialog.tc-modal{width:492px;max-height:800px;padding:5px;border:9px solid transparent;border-image:var(--tc-skin) 12.381 11.749 12.381 12.367 fill stretch;border-radius:0;background:none;color:#080808;box-shadow:none;font:700 16px var(--tc-font);overflow:auto}
+dialog.tc-modal::backdrop{background:#132e3526;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.tc-modal #modalContent{display:flex;flex-direction:column;gap:5px;padding:0;min-height:0}
+.tc-modal #modalContent>h2{flex:none;width:100%;min-height:62px;padding:8px 4px;margin:0;text-align:center;font:700 31px/1.45 var(--tc-font);color:#000;border:9px solid transparent;border-image:var(--tc-skin) 12.381 11.749 12.381 12.367 fill stretch;border-radius:0;background:none;box-shadow:none}
+.tc-modal p{color:#161616}
+.tc-modal .modalMessage{font-size:19px;line-height:1.8;text-align:center;margin:26px 8px;overflow-wrap:anywhere}
+.tc-modal #closeModal,.tc-modal .confirmBuy,.tc-modal .tc-red,.tc-modal .tc-white{flex:none;display:flex;align-items:center;justify-content:center;width:172px;height:63px;min-height:0;margin:10px auto 2px;padding:4px 12px 9px;border:0;border-radius:0;outline:0;background:var(--tc-red) center/100% 100% no-repeat;color:#fff;box-shadow:none;text-shadow:none;font:700 20px/1.3 var(--tc-font);touch-action:manipulation}
+.tc-modal .tc-white{background-image:var(--tc-white);color:#0b0b0b}
+.tc-modal button:active:not(:disabled){transform:translateY(1px);filter:brightness(.93);box-shadow:none}
+.tc-modal button:focus-visible{outline:3px solid #007792;outline-offset:2px}
+.tc-modal button:disabled{opacity:.55;cursor:wait}
+dialog.tc-modal.purchaseConfirm{width:492px;padding:5px}
+.tc-modal.purchaseConfirm #modalContent{display:grid;grid-template-columns:1fr 1fr;gap:5px;padding:0 44px 3px}
+.tc-modal.purchaseConfirm #modalContent>h2{grid-column:1/-1;margin:0 -44px;width:calc(100% + 88px)}
+.tc-modal.purchaseConfirm .purchaseQuestion,.tc-modal.purchaseConfirm .modalMessage{grid-column:1/-1;text-align:center;font:700 24px/1.6 var(--tc-font);color:#000;margin:28px -34px 30px;overflow-wrap:anywhere}
+.tc-modal.purchaseConfirm .modalMessage{font-size:19px}
+.tc-modal.purchaseConfirm .purchaseBalance{display:block;margin-top:24px;color:#43575c;font:700 17px/1.6 var(--tc-font)}
+.tc-modal.purchaseConfirm .purchaseBalance>span{white-space:nowrap}
+.tc-modal.purchaseConfirm #closeModal{grid-row:3;grid-column:1;background-image:var(--tc-white);color:#080808}
+.tc-modal.purchaseConfirm .confirmBuy{grid-row:3;grid-column:2}
+.tc-modal.purchaseConfirm #closeModal,.tc-modal.purchaseConfirm .confirmBuy{width:172px;height:63px;margin:0 auto;font-size:21px;padding:4px 8px 9px;border:0}
+.tc-modal .modalTotal{color:#171717;margin:12px 0;font:700 34px var(--tc-font)}
+.tc-modal .resultlist{max-height:420px;margin:4px 15px;overscroll-behavior:contain}
+.tc-modal .row{border-color:#4f626c44;color:#131b20}
+.tc-modal .row b{color:#0b2e40}
+.tc-modal .scoreStage{position:relative;isolation:isolate;min-height:188px;display:flex;flex-direction:column;align-items:center;justify-content:center;margin:8px 23px 0}
+.tc-modal .scoreStage::before{content:'';position:absolute;z-index:-1;inset:0;background:url('assets/toreca/tc_ef_ray.webp') center/190px no-repeat;animation:tc-ray 120s linear infinite}
+.tc-modal .scoreStage::after{content:'';position:absolute;z-index:-1;inset:0;background:url('assets/toreca/tc_ef_light.webp') center/155px no-repeat}
+.tc-modal .scoreStage>span,.tc-modal .cardScore>span{font:700 24px TcInter,sans-serif}
+.tc-modal .scoreStage>strong{font:700 58px/1.3 TcInter,sans-serif;max-width:100%;overflow-wrap:anywhere;border-top:1px solid #222;width:100%;text-align:center}
+.tc-modal .resultHint{margin:3px 10px;text-align:center;font-size:12px;line-height:1.6;color:#3b4850}
+.tc-modal .cardScore{margin:8px 26px 0;text-align:center}
+.tc-modal .cardScore>span{display:block;font-size:17px}
+.tc-modal .cardScore>strong{display:block;border-top:1px solid #222;font:700 37px/1.4 TcInter,sans-serif;overflow-wrap:anywhere}
+.tc-modal .cardStage{margin:0 auto;max-width:100%;width:324px;text-align:center;background:url('assets/toreca/tc_ef_light.webp') center/contain no-repeat}
+.tc-modal .cardStage>img{display:block;margin:auto;width:260px;height:367px;max-width:100%;object-fit:contain;filter:drop-shadow(0 4px 6px #23384b33)}
+.tc-modal #resultCardName{font-size:15px;margin:6px 0 0;overflow-wrap:anywhere}
+.tc-modal .cardActions{display:flex;gap:20px;justify-content:center;margin:0 0 2px}
+.tc-modal .cardActions>button{margin:0;max-width:calc(50% - 20px);font-size:20px}
+.tc-modal #choiceError{margin:0 10px;text-align:center;font-size:13px;color:#a7102b;overflow-wrap:anywhere}
+.tc-modal #choiceError:empty{display:none}
+.tc-modal #closeModal[hidden]{display:none!important}
+#action{color:#65491f;font-family:TcInter,'Hiragino Kaku Gothic ProN','Hiragino Sans','Yu Gothic',YuGothic,sans-serif;font-size:24px;font-weight:700;font-style:normal;letter-spacing:0;text-shadow:none;font-synthesis:none}
+#actionSub,#game[data-state="idle"] #actionSub{color:#98752e;font-family:TcInter,'Hiragino Kaku Gothic ProN','Hiragino Sans','Yu Gothic',YuGothic,sans-serif;font-size:10px;font-weight:700;font-style:normal;letter-spacing:0;line-height:1.4;text-shadow:none}
+.catchstrip{height:96px;grid-template-rows:23px minmax(0,1fr);row-gap:3px;align-items:center}
+.catchstrip,.catchstrip *{font-family:TcInter,'Hiragino Kaku Gothic ProN','Hiragino Sans','Yu Gothic',YuGothic,sans-serif;font-weight:700;font-synthesis:none}
+.catchstrip .basketHeading{grid-column:1/-1;align-self:start;border:0;padding-left:8px;font-size:13px;font-weight:700;color:#bcdce7;line-height:23px;font-variant-numeric:tabular-nums}
+.catchstrip>.basketHeading+*,.catchstrip>.empty{border-left:0}
+/* Farm final cascade, normalized to the 500px game canvas. */
+.controls{left:4%;right:4%;bottom:50px;padding:0;display:flex;flex-direction:column;gap:7.5px;background:none}
+.catchstrip{position:relative;height:90px;flex-shrink:0;padding:4px 15px;margin-bottom:0;grid-template-rows:16px minmax(0,1fr);row-gap:0}
+.catchstrip .basketHeading{padding-left:3px;font-family:var(--tc-font);font-size:11px;font-weight:700;line-height:16px;transform:translateY(6px)}
+.catchstrip .catchitem{height:100%;flex-direction:column;gap:0;padding:0 4px;border-left:0;background:transparent;border-radius:7px}
+.catchstrip .catchitem img{width:92px;height:44px;max-width:100%;object-fit:contain}
+.catchstrip .catchitem b{font-size:18px;line-height:1;letter-spacing:0;font-variant-numeric:tabular-nums;white-space:nowrap;text-align:center}
+.catchstrip .basketAll{font-size:12px;border-left:0;border-radius:7px;background:transparent}
+.catchstrip .empty{position:absolute;inset:0;display:grid;place-items:center;padding:0 15px;font-family:'Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif;font-size:14px;font-weight:500;line-height:1.8;text-align:center;pointer-events:none}
+#rates{height:85px;flex-shrink:0;align-items:center;margin:0;gap:5px}
+#rateTrack{gap:10px;padding:1px 1px 4px}
+#rateTrack button{flex:0 0 135px;min-width:135px;height:77.5px;font-size:18px;padding:5px 3px;gap:1px}
+#rateTrack img{height:37px;width:60px}
+#rates .rateArrow{flex:0 0 32.5px;width:32.5px;align-self:stretch;margin-bottom:3px}
+.actionrow{width:88%;max-width:none;margin:0 auto}
+.actionrow{flex-shrink:0}
+.actionrow #action{height:69px;min-height:69px;padding:5px 3px;font-size:22px;outline:none;border:2px solid #986a21;box-shadow:inset 0 0 0 2px #fff1a6,0 4px #815721,0 8px 14px #48632c30}
+.foot{margin-top:auto;height:14px;min-height:14px;flex-shrink:0;font-size:9px;line-height:1.2}
+.foot button{font-size:10px;padding:0}
+@keyframes tc-ray{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.tc-modal .scoreStage::before{animation:none}}
+#rushPortal{z-index:40;pointer-events:auto;animation:none;background:#a27927 var(--intro-poster,url('assets/rush-intro-poster.jpg?v=8')) center/cover no-repeat;opacity:var(--rush-opacity,1)}
+#rushPortal.discoveryMode{background-color:#0bbbe8}
+#discoveryFallback{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;color:#fff;text-align:center;background:#063b6038;text-shadow:0 2px 4px #052c53}
+#discoveryFallback img{width:86%;height:auto;max-height:42%;object-fit:contain}
+#discoveryFallback strong{font-size:32px;font-weight:900}
+#discoveryFallback small{font-size:16px;font-weight:700}
+#rushPortal.videoReady #discoveryFallback{display:none}
+#rushPortal .portalRings,#rushPortal .portalTitle{display:none}
+#rushIntroVideo{position:absolute;left:0;top:0;width:1px;height:1px;opacity:0;pointer-events:none}
+#rushIntroCanvas{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0}
+#rushPortal.videoReady #rushIntroCanvas{opacity:1}
+#reward.auroraMiss{background:radial-gradient(ellipse at 50% 35%,#315b78,#142e49);border-color:#c0d5e3;box-shadow:0 0 0 3px #3e657e,0 8px 30px #00203555;color:#edf6ff}
+#reward.auroraMiss .rewardArt{background:none}
+#reward.auroraMiss #rewardTag{color:#a4c9e3}
+#reward.auroraMiss #rewardValue{color:#ffd59a}
+@media(prefers-reduced-motion:reduce){#rushIntroVideo,#rushIntroCanvas{display:none}}
+
+
+#reward.seagullNotice .rewardArt{height:160px;width:80%}
+#seagullRewardArt{position:relative;height:100%;width:auto;max-width:100%;aspect-ratio:603/515;margin:auto}#seagullRewardArt[hidden],#rewardImage[hidden]{display:none}#seagullRewardArt .seagullPortrait{position:absolute;inset:0;background:url("assets/opening-seagull-atlas.webp") 99.3856% 89.5805%/207.9602% 243.4951% no-repeat}#seagullRewardArt #seagullRewardBait{position:absolute;left:90.38%;top:22.91%;width:20%;height:24%;transform:translate(-50%,-50%);object-fit:contain;filter:none;animation:none}

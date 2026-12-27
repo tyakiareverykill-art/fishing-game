@@ -1,0 +1,14 @@
+#ryuguGreeting{position:absolute;inset:0;z-index:8;isolation:isolate;animation:otohimeEnter .65s ease-out both;transition:opacity .45s ease,transform .45s ease}
+#ryuguGreeting[hidden]{display:none!important}#ryuguGreeting[data-leaving="true"]{opacity:0;transform:translateY(-8px);pointer-events:none}
+#ryuguGreeting::before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#062e4c88,transparent 60%);z-index:-1}
+.otohimeHalo{position:absolute;left:3%;right:3%;top:16%;height:54%;border-radius:50%;background:radial-gradient(ellipse,#f6e9bb65,transparent 69%);filter:blur(8px)}
+.otohimeArt{position:absolute;left:8%;top:17%;width:84%;height:57%;object-fit:contain;object-position:center bottom;filter:drop-shadow(0 8px 18px #042c5144);animation:otohimeBreathe 4.8s ease-in-out infinite;pointer-events:none}
+.otohimeDialogue{position:absolute;left:26px;right:26px;bottom:12%;min-height:162px;padding:28px 25px 15px;border:1px solid #ffe6ad;border-radius:19px;background:linear-gradient(135deg,#fff9eefa,#e5f5f1f5);color:#244457;box-shadow:0 0 0 4px #d6b5784d,inset 0 0 0 5px #fffdf366,0 12px 30px #002c4870}
+.otohimeName{position:absolute;top:-17px;left:22px;min-width:90px;padding:5px 18px;border:1px solid #f4d89d;border-radius:18px;background:linear-gradient(#22747d,#144351);color:#fff1d3;font-size:17px;font-weight:800;text-align:center;letter-spacing:.2em;box-shadow:0 3px 9px #12384c33}
+.otohimeLine{margin:0;min-height:69px;font-size:21px;font-weight:650;line-height:1.75;letter-spacing:.015em;text-align:left;text-wrap:pretty}
+#ryuguGreeting .otohimeNext{display:block;margin:12px 0 0 auto;padding:8px 12px;border:0;border-radius:10px;background:#145365;color:#fff7dc;font-size:15px;font-weight:750;cursor:pointer;min-height:39px;box-shadow:inset 0 1px 0 #ffffff33}
+#ryuguGreeting .otohimeNext:disabled{opacity:.65;cursor:default}#ryuguGreeting .otohimeNext:focus-visible{outline:3px solid #d5a74f;outline-offset:3px}
+#game[data-state="ryuguGreeting"] .controls,#game[data-state="ryuguGreeting"] #hint,#game[data-state="ryuguGreeting"] #toast{visibility:hidden;pointer-events:none}
+@keyframes otohimeEnter{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+@keyframes otohimeBreathe{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+@media(prefers-reduced-motion:reduce){#ryuguGreeting,.otohimeArt{animation:none}#ryuguGreeting{transition:opacity .15s}#ryuguGreeting[data-leaving="true"]{transform:none}}

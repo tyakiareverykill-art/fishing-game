@@ -1,0 +1,68 @@
+/* Original ocean cabinet; the two three-symbol drums are the focal point. */
+/* Keep the single dough icon compact without changing layout or symbol counts. */
+img[src*="bait-dough-single.webp"]{scale:.666666667}
+#seagullRewardArt #seagullRewardBait[src*="bait-dough-single.webp"]{scale:1;transform:translate(-50%,-50%) scale(.666666667)}
+#loadoutSlot{position:absolute;inset:0;z-index:30;display:grid;place-items:center;color:#fff3d0;font-family:inherit;isolation:isolate;outline:none;opacity:1;transition:opacity .28s ease}
+#loadoutSlot[data-exiting=true]{opacity:0;pointer-events:none}
+.slotBackdrop{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 45%,#06325066,#00131fcb);backdrop-filter:blur(3px)}
+.slotMachine{position:relative;width:470px;height:705px;filter:drop-shadow(0 20px 19px #0009);animation:slotEnter .5s cubic-bezier(.16,1,.3,1) both}
+.slotCabinetArt{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;user-select:none}
+.slotMarquee{position:absolute;inset:0;pointer-events:none}
+.slotPortrait{position:absolute;left:87px;top:39px;width:88px;height:84px;overflow:hidden;filter:drop-shadow(0 2px 2px #0009);mask-image:linear-gradient(#000 0 84%,transparent)}
+.slotPortrait img{position:absolute;width:188px;height:188px;max-width:none;left:-40px;top:0}
+.slotBrand{position:absolute;left:169px;top:56px;width:235px;height:77px;filter:drop-shadow(0 3px 3px #001124)}
+.slotColumnLabels{position:absolute;top:116px;left:72px;right:72px;display:grid;grid-template-columns:1fr 1fr;gap:13px;text-align:center;z-index:2;font-size:12px;letter-spacing:3px;font-weight:800;color:#fff1c9;text-shadow:0 1px 2px #000}
+.slotColumnLabels span{background:linear-gradient(#173b60,#06182e);border:1px solid #c3b285;border-radius:4px;line-height:20px;box-shadow:inset 0 1px #d3efff33,0 2px 3px #0008}
+.slotLamps{position:absolute;left:42px;right:42px;top:146px;bottom:152px;display:grid;grid-template-columns:1fr 1fr;align-content:space-between;pointer-events:none}
+.slotLamps i{width:5px;height:13px;border-radius:50%;background:#bdfaff;box-shadow:0 0 7px 3px #45cfff9c;animation:slotLamp 1.1s ease-in-out infinite alternate}
+.slotLamps i:nth-child(even){justify-self:end;animation-delay:-.55s}.slotLamps i:nth-child(3n){animation-delay:-.8s}
+.slotReels{position:absolute;top:133px;left:66px;right:66px;display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:4px;border:1px solid #131923;border-radius:10px;background:linear-gradient(90deg,#02080e,#a8b0b8 48%,#e1e4e4 50%,#40494c 52%,#02080e);box-shadow:inset 0 3px 7px #000,0 1px 1px #d4eaf988,0 -1px 2px #0009}
+.slotReel{position:relative;height:432px;overflow:hidden;background:#fff;border:1px solid #a89975;border-radius:6px;isolation:isolate;box-shadow:inset 0 0 0 1px #fff}
+.slotStrip{position:absolute;inset:0;perspective:560px;perspective-origin:50% 50%;transform-style:preserve-3d}
+.slotSymbol{position:absolute;top:0;left:0;width:100%;height:144px;display:flex;align-items:center;justify-content:center;backface-visibility:hidden;transform-origin:50% 50%;will-change:transform}
+.slotSymbol:after{content:'';height:1px;position:absolute;left:9px;right:9px;bottom:0;background:linear-gradient(90deg,transparent,#a8894e44,transparent)}
+.slotBaitArt{width:150px;height:136px;position:relative}
+.slotBaitArt img{position:absolute;object-fit:contain;width:108px;height:108px;left:21px;top:14px;filter:drop-shadow(0 5px 3px #775d3340)}
+.baitCount2 img{width:83px;height:83px;left:0;top:25px;transform:rotate(-14deg)}.baitCount2 img+img{left:67px;top:21px;transform:rotate(14deg)}
+.baitCount3 img{width:77px;height:77px;left:36px;top:0}.baitCount3 img:nth-child(2){left:0;top:46px;transform:rotate(-17deg)}.baitCount3 img:nth-child(3){left:73px;top:46px;transform:rotate(17deg)}
+.rodSymbol img{width:130px;height:130px;object-fit:contain;filter:drop-shadow(0 4px 2px #775d3344)}
+.slotGlass{position:absolute;inset:0;z-index:3;pointer-events:none;background:linear-gradient(#0003 0%,#0000000d 12%,transparent 33%,transparent 67%,#0000000d 88%,#0003 100%);box-shadow:inset 3px 0 5px #0000000d,inset -3px 0 5px #0000000d;border-radius:5px}
+.slotGlass:after{content:'';position:absolute;inset:0;background:linear-gradient(108deg,transparent 18%,#fff3 20%,#fff0 33%,transparent 67%,#fff2 69%,transparent 77%);opacity:.55}
+.slotSelection{position:absolute;top:144px;left:0;right:0;height:144px;z-index:4;pointer-events:none;border-top:1px solid #ae863e9c;border-bottom:1px solid #ae863e9c;background:linear-gradient(90deg,#f4cb6522,#fff0 15%,#fff0 85%,#f4cb6522);transition:box-shadow .25s,background .25s}
+.slotPayline{position:absolute;top:50%;margin-top:-8px;width:0;height:0;border-top:8px solid transparent;border-bottom:8px solid transparent;filter:drop-shadow(0 0 3px #ffc342);z-index:5}.slotPayline.left{left:-10px;border-left:11px solid #fff0af}.slotPayline.right{right:-10px;border-right:11px solid #fff0af}
+.slotReadouts{position:absolute;top:607px;left:87px;right:84px;display:grid;grid-template-columns:1fr 1fr;gap:45px}
+.slotReadouts>span{height:32px;display:grid;place-items:center;white-space:nowrap;color:#b9def2;font-size:15px;letter-spacing:1px;font-weight:700;text-shadow:0 0 8px #49bfff55;transition:color .2s}
+.slotIndicators{position:absolute;top:589px;left:141px;right:141px;display:flex;justify-content:space-between}.slotIndicators i{width:9px;height:9px;background:#082740;border:1px solid #77d7f1;border-radius:50%;box-shadow:inset 0 2px 3px #000}
+#loadoutSlot[data-left-stopped=true] .slotIndicators i:first-child,#loadoutSlot[data-right-stopped=true] .slotIndicators i:last-child{background:#ffec9e;box-shadow:0 0 9px #ffd16d}
+#loadoutSlot[data-left-stopped=true] .slotReadouts>span:first-child,#loadoutSlot[data-right-stopped=true] .slotReadouts>span:last-child{color:#fff0b7;text-shadow:0 0 8px #f9c85488}
+.slotReel.isStopped .slotSelection{box-shadow:inset 0 0 0 2px #dcad57b3;animation:slotStop .42s ease-out both}
+#loadoutSlot[data-ready=true] .slotLamps i{animation:slotCelebrate .8s ease-in-out 2 alternate;background:#fffbdc;box-shadow:0 0 8px 3px #ffe187b3}
+#loadoutSlot[data-ready=true][data-rod="3"] .slotMachine{filter:drop-shadow(0 18px 20px #0009) drop-shadow(0 0 13px #eabc4e66)}
+#loadoutSlot[data-ready=true][data-rod="2"] .slotReel:last-of-type .slotSelection{box-shadow:inset 0 0 0 2px #f175578c}
+@keyframes slotEnter{from{opacity:0;transform:translateY(18px) scale(.93)}to{opacity:1;transform:translateY(0) scale(1)}}
+@keyframes slotLamp{from{opacity:.38}to{opacity:.95}}@keyframes slotCelebrate{from{opacity:.7}to{opacity:1}}@keyframes slotStop{from{background-color:#fff8}to{background-color:#fff0}}
+#loadoutSlot[data-reduced=true],#loadoutSlot[data-reduced=true] *,#loadoutSlot[data-reduced=true] *:after{animation:none!important;transition:none!important}
+@media(prefers-reduced-motion:reduce){#loadoutSlot,#loadoutSlot *,#loadoutSlot *:after{animation:none!important;transition:none!important}}
+
+/* White reel paper, a clear centre line, and rod-specific accents. */
+.slotSelection{border:3px solid #80f0ff;border-radius:5px;background:transparent;box-shadow:0 0 8px #1bc5ef55}
+.slotPayline{margin-top:-12px;border-top-width:12px;border-bottom-width:12px;filter:drop-shadow(0 0 4px #36ddff)}.slotPayline.left{left:-15px;border-left:16px solid #bbf8ff}.slotPayline.right{right:-15px;border-right:16px solid #bbf8ff}
+.slotLineLabel{position:absolute;right:calc(100% + 19px);top:50%;transform:translateY(-50%);font-size:12px;line-height:1.35;font-weight:900;writing-mode:vertical-rl;letter-spacing:2px;padding:7px 4px;background:#072b46;border:1px solid #9ae8fa;border-radius:5px;color:#efffff;box-shadow:0 2px 5px #000a;text-shadow:0 1px #000;z-index:6}
+.rodSymbol:before{content:'';position:absolute;width:109px;height:109px;border-radius:50%;left:50%;top:50%;transform:translate(-50%,-50%);z-index:-1}
+.rodSymbol[data-value="2"]:before{background:radial-gradient(circle,#fff6e6 0,#ffc7aa88 47%,#e6544677 66%,#ed634b00 73%);border:1px solid #e96a4966;box-shadow:0 0 12px #e8503033}
+.rodSymbol[data-value="3"]:before{background:repeating-conic-gradient(from 15deg,#ffd45b11 0deg 15deg,#fff8b900 15deg 30deg),radial-gradient(circle,#fffce7 0,#ffe69fa6 42%,#ecb22e99 66%,#ffc33400 73%);border:2px solid #c5953988;box-shadow:0 0 14px #eab33544}
+.rodSymbol[data-value="3"] img{filter:drop-shadow(0 0 2px #e6a723) drop-shadow(0 4px 2px #775d3355)}
+.slotRarity{position:absolute;right:8px;bottom:7px;font-style:normal;font-size:12px;letter-spacing:1px;color:#bb6629;text-shadow:0 1px #fff7df}
+.rodSymbol[data-value="3"] .slotRarity{color:#9c6400;text-shadow:0 1px #fff0a8}
+.slotBaitHint{position:absolute;left:79px;top:643px;width:139px;text-align:center;color:#e8f8ff;font-size:10px;line-height:16px;text-shadow:0 1px 3px #001328}
+.slotReadouts>span{font-size:15px;letter-spacing:0}
+#loadoutSlot[data-left-stopped=true][data-bait="3"] .slotReel:first-child .slotSelection{border-color:#bdfff5;box-shadow:0 0 12px #44e6d988}
+#loadoutSlot[data-right-stopped=true][data-tier="red"] .slotReel:nth-child(2) .slotSelection{border-color:#ffb893;box-shadow:inset 0 0 18px #ff643f33,0 0 12px #ff643f99}
+#loadoutSlot[data-right-stopped=true][data-tier="gold"] .slotReel:nth-child(2) .slotSelection{border-color:#fff1a3;box-shadow:inset 0 0 20px #f6bd4644,0 0 15px #ffca58a6}
+#loadoutSlot[data-right-stopped=true][data-tier="red"] .slotReadouts>span:last-child{color:#ffbf9e}
+#loadoutSlot[data-ready=true][data-tier="red"] .slotLamps i{background:#ffe0cf;box-shadow:0 0 8px 3px #ff745f99}
+#loadoutSlot[data-ready=true][data-tier="normal"] .slotLamps i{animation:none;background:#bdfaff;box-shadow:0 0 7px 3px #45cfff80}
+.slotReel.isStopped .slotSelection{box-shadow:inset 0 0 0 1px #d4f5ff55,0 0 8px #30d7ff55}
+
+/* Fit the approved cabinet window without changing reel timing or symbol indices. */
+.slotReels{top:169px;left:72px;right:72px;transform:scaleY(.81);transform-origin:top center}.slotColumnLabels{top:145px}.slotBrand{top:104px;left:120px;width:230px;height:52px;object-fit:contain}.slotPortrait{display:none}.slotReadouts{top:586px;left:48px;right:48px;gap:34px}.slotIndicators{top:568px}.slotBaitHint{top:628px}.slotLamps{top:180px;bottom:180px}
