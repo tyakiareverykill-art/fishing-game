@@ -6,7 +6,7 @@
 <section class="hud"><div class="baitBox"><span data-i18n="page.t038">エサ</span><div id="baitIcons"></div></div><div class="rodBox"><img id="rodIcon" src="assets/rod-black.webp" alt="黒い釣り竿" data-i18n-alt="page.t006"><span id="rodLabel" data-i18n="page.t039">通常</span></div><button class="nav" id="rules" aria-label="ルールを開く" data-i18n-aria-label="page.t007"><svg viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 7c-3-3-6-3-10-3v15c4 0 7 0 10 3 3-3 6-3 10-3V4c-4 0-7 0-10 3Zm0 0v15M5 7v9c2 0 3 .3 4 1M19 7v9c-2 0-3 .3-4 1"></path></svg><small data-i18n="page.t040">ルール</small></button><button class="nav" id="instantCatch" aria-label="即釣り" data-i18n-aria-label="page.t008" aria-pressed="false" data-i18n="page.t008">即釣り<small>OFF</small></button><button class="sound" id="sound" aria-label="サウンドをオンにする" data-i18n-aria-label="page.t009">♪<small>OFF</small></button></section>
 <style>
     #superRushBadge { display:none; color:#ffec9c; text-shadow:0 1px 4px #421506; font-weight:900; }
-    #game[data-super-rush="true"] #superRushBadge { display:inline; }
+    #game[data-super-rush="true"] #rushLabel { display:none; }
     </style><style>
 #superRushReveal { display:none; position:absolute; inset:0; z-index:1000;
   place-items:center; background:#000; color:#fff; text-align:center; }
